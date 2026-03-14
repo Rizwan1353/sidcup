@@ -1,1 +1,1 @@
-# sidcup!
+# sidcup
